@@ -70,7 +70,5 @@ Desplegar una instancia funcional de Odoo v17 en un entorno virtualizado usando 
 
 ## ✍️ Autor
 
-**Moisés C.J.**  
+**Moisés D.Q.**  
 Estudiante de Ingeniería en Sistemas – FICCT UAGRM  
-Apasionado por la resolución técnica, documentación clara y desarrollo modular
-
